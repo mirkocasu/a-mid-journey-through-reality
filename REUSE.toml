@@ -1,0 +1,389 @@
+# Copyright and licence of the files that carry no SPDX header. The licence
+# texts are in LICENSES/. See https://reuse.software/spec-3.3/.
+#
+# The code is by Mirko Casu. The data, the generated images, the Grad-CAM maps
+# and the documents are by the five authors of the paper. The real photographs
+# come from Flickr and are in the public domain (Public Domain Mark 1.0 or
+# CC0 1.0); data/flickr_photos.csv lists their sources. This file is built
+# from data/stimuli.csv and data/flickr_photos.csv.
+
+version = 1
+
+# Configuration files that take no comment.
+[[annotations]]
+path = ".gitignore"
+SPDX-FileCopyrightText = "2026 Mirko Casu"
+SPDX-License-Identifier = "MIT"
+
+# Survey data, classifier outputs and the tables in results/.
+[[annotations]]
+path = ["data/**", "results/**"]
+SPDX-FileCopyrightText = "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Images made with Midjourney v6 (and Magnific AI) and their Grad-CAM maps.
+[[annotations]]
+path = ["stimuli/**/*_mj.jpg", "stimuli/**/*_mjm.jpg", "gradcam/midjourney_v6/**", "gradcam/midjourney_v6_magnific/**"]
+SPDX-FileCopyrightText = "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Documents.
+[[annotations]]
+path = ["README.md", "data/README.md", "CITATION.cff"]
+SPDX-FileCopyrightText = "2026 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# The figure of the README shows the first six images of variant alpha.
+[[annotations]]
+path = "docs/assets/alpha-first-six-*.webp"
+SPDX-FileCopyrightText = ["Photo by BILL LIU, Flickr, https://www.flickr.com/photos/123250024@N05/34149762504/", "Photo by Abel Maestro Garcia, Flickr, https://www.flickr.com/photos/98156561@N02/35895012446/", "2026 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+# Logos of the authors' institutions: they belong to their owners.
+[[annotations]]
+path = ["docs/assets/logo-unict-dark.png", "docs/assets/logo-unict-light.png"]
+SPDX-FileCopyrightText = "University of Catania"
+SPDX-License-Identifier = "LicenseRef-Institutional-Logos"
+
+[[annotations]]
+path = ["docs/assets/logo-iplab-dark.svg", "docs/assets/logo-iplab-light.svg"]
+SPDX-FileCopyrightText = "Image Processing Laboratory (IPLab), University of Catania"
+SPDX-License-Identifier = "LicenseRef-Institutional-Logos"
+
+# Real photographs shown to participants.
+[[annotations]]
+path = "stimuli/alpha/01_real.jpg"
+SPDX-FileCopyrightText = "Photo by BILL LIU, Flickr, https://www.flickr.com/photos/123250024@N05/34149762504/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/alpha/03_real.jpg"
+SPDX-FileCopyrightText = "Photo by Abel Maestro Garcia, Flickr, https://www.flickr.com/photos/98156561@N02/35895012446/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/alpha/07_real.jpg"
+SPDX-FileCopyrightText = "Photo by Santa Mònica, Flickr, https://www.flickr.com/photos/artssantamonica/51263673211/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/alpha/09_real.jpg"
+SPDX-FileCopyrightText = "Photo by Santa Mònica, Flickr, https://www.flickr.com/photos/artssantamonica/51859998648/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/alpha/11_real.jpg"
+SPDX-FileCopyrightText = "Photo by Kuzinkov Konstantin, Flickr, https://www.flickr.com/photos/193775220@N08/51561139840/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/beta/07_real.jpg"
+SPDX-FileCopyrightText = "Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/18815802284/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/beta/08_real.jpg"
+SPDX-FileCopyrightText = "Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/19084974190/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/beta/10_real.jpg"
+SPDX-FileCopyrightText = "Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/19202770832/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/beta/11_real.jpg"
+SPDX-FileCopyrightText = "Photo by Marcu Ioachim, Flickr, https://www.flickr.com/photos/ioachimphotos/25561159834/"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "stimuli/beta/13_real.jpg"
+SPDX-FileCopyrightText = "Photo by Stare Siołkowice, Flickr, https://www.flickr.com/photos/staresiolkowice/43558496385/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/delta/02_real.jpg"
+SPDX-FileCopyrightText = "Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/19125522283/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/delta/05_real.jpg"
+SPDX-FileCopyrightText = "Photo by Cezary Kucharski, Flickr, https://www.flickr.com/photos/35354298@N00/36123854882/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/delta/07_real.jpg"
+SPDX-FileCopyrightText = "Photo by Garry Knight, Flickr, https://www.flickr.com/photos/garryknight/5828527701/"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "stimuli/delta/11_real.jpg"
+SPDX-FileCopyrightText = "Photo by Isaac Queiroz, Flickr, https://www.flickr.com/photos/108438803@N04/11555629115/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/delta/14_real.jpg"
+SPDX-FileCopyrightText = "Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/16854896575/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/delta/15_real.jpg"
+SPDX-FileCopyrightText = "Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/19022516689/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/epsilon/02_real.jpg"
+SPDX-FileCopyrightText = "Photo by Image Catalog, Flickr, https://www.flickr.com/photos/image-catalog/22858990581/"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "stimuli/epsilon/07_real.jpg"
+SPDX-FileCopyrightText = "Photo by Fundación Superación de la Pobreza, Flickr, https://www.flickr.com/photos/fundacionsuperacionpobreza/12178067993/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/epsilon/10_real.jpg"
+SPDX-FileCopyrightText = "Photo by Caitlin Ison, Flickr, https://www.flickr.com/photos/caitcaitison/28446497399/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/epsilon/11_real.jpg"
+SPDX-FileCopyrightText = "Photo by SmartDrones Aarhus, Flickr, https://www.flickr.com/photos/smartdrones/29208437650/"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "stimuli/epsilon/13_real.jpg"
+SPDX-FileCopyrightText = "Photo by Sebrae-SP, Flickr, https://www.flickr.com/photos/sebraesp/36551914242/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/epsilon/15_real.jpg"
+SPDX-FileCopyrightText = "Photo by Jaroslav A. Polák, Flickr, https://www.flickr.com/photos/kojotisko/11533391145/"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "stimuli/gamma/01_real.jpg"
+SPDX-FileCopyrightText = "Photo by Special Olympics nationale Sommerspiele 2018, Flickr, https://www.flickr.com/photos/151872093@N05/28878622678/"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "stimuli/gamma/04_real.jpg"
+SPDX-FileCopyrightText = "Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/19406894759/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/gamma/08_real.jpg"
+SPDX-FileCopyrightText = "Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/19405500780/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/gamma/09_real.jpg"
+SPDX-FileCopyrightText = "Photo by Santa Mònica, Flickr, https://www.flickr.com/photos/artssantamonica/51523170084/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+[[annotations]]
+path = "stimuli/gamma/10_real.jpg"
+SPDX-FileCopyrightText = "Photo by Sudesb, Flickr, https://www.flickr.com/photos/sudesb/53081287271/"
+SPDX-License-Identifier = "CC-PDM-1.0"
+
+# Grad-CAM maps over the real photographs: the photograph is in the public
+# domain, the map is by the authors.
+[[annotations]]
+path = "gradcam/real/5828527701.jpg"
+SPDX-FileCopyrightText = ["Photo by Garry Knight, Flickr, https://www.flickr.com/photos/garryknight/5828527701/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC0-1.0"
+
+[[annotations]]
+path = "gradcam/real/11533391145.jpg"
+SPDX-FileCopyrightText = ["Photo by Jaroslav A. Polák, Flickr, https://www.flickr.com/photos/kojotisko/11533391145/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC0-1.0"
+
+[[annotations]]
+path = "gradcam/real/11555629115.jpg"
+SPDX-FileCopyrightText = ["Photo by Isaac Queiroz, Flickr, https://www.flickr.com/photos/108438803@N04/11555629115/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/11615406925.jpg"
+SPDX-FileCopyrightText = ["Photo, Flickr, https://www.flickr.com/photo.gne?id=11615406925", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND (CC-PDM-1.0 OR CC0-1.0)"
+
+[[annotations]]
+path = "gradcam/real/11616125406.jpg"
+SPDX-FileCopyrightText = ["Photo, Flickr, https://www.flickr.com/photo.gne?id=11616125406", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND (CC-PDM-1.0 OR CC0-1.0)"
+
+[[annotations]]
+path = "gradcam/real/12178067993.jpg"
+SPDX-FileCopyrightText = ["Photo by Fundación Superación de la Pobreza, Flickr, https://www.flickr.com/photos/fundacionsuperacionpobreza/12178067993/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/14151984182.jpg"
+SPDX-FileCopyrightText = ["Photo by Isaac Queiroz, Flickr, https://www.flickr.com/photos/108438803@N04/14151984182/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/14499993322.jpg"
+SPDX-FileCopyrightText = ["Photo by Benjamin Balázs, Flickr, https://www.flickr.com/photos/brenkee/14499993322/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC0-1.0"
+
+[[annotations]]
+path = "gradcam/real/14714999679.jpg"
+SPDX-FileCopyrightText = ["Photo, Flickr, https://www.flickr.com/photo.gne?id=14714999679", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND (CC-PDM-1.0 OR CC0-1.0)"
+
+[[annotations]]
+path = "gradcam/real/16854896575.jpg"
+SPDX-FileCopyrightText = ["Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/16854896575/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/18815802284.jpg"
+SPDX-FileCopyrightText = ["Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/18815802284/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/19022481739.jpg"
+SPDX-FileCopyrightText = ["Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/19022481739/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/19022516689.jpg"
+SPDX-FileCopyrightText = ["Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/19022516689/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/19084974190.jpg"
+SPDX-FileCopyrightText = ["Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/19084974190/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/19125522283.jpg"
+SPDX-FileCopyrightText = ["Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/19125522283/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/19202770832.jpg"
+SPDX-FileCopyrightText = ["Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/19202770832/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/19263056658.jpg"
+SPDX-FileCopyrightText = ["Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/19263056658/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/19405500780.jpg"
+SPDX-FileCopyrightText = ["Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/19405500780/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/19406894759.jpg"
+SPDX-FileCopyrightText = ["Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/19406894759/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/19442201141.jpg"
+SPDX-FileCopyrightText = ["Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/19442201141/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/19567318996.jpg"
+SPDX-FileCopyrightText = ["Photo by phildavismedia, Flickr, https://www.flickr.com/photos/66699584@N06/19567318996/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/22858990581.jpg"
+SPDX-FileCopyrightText = ["Photo by Image Catalog, Flickr, https://www.flickr.com/photos/image-catalog/22858990581/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC0-1.0"
+
+[[annotations]]
+path = "gradcam/real/25561159834.jpg"
+SPDX-FileCopyrightText = ["Photo by Marcu Ioachim, Flickr, https://www.flickr.com/photos/ioachimphotos/25561159834/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC0-1.0"
+
+[[annotations]]
+path = "gradcam/real/28446497399.jpg"
+SPDX-FileCopyrightText = ["Photo by Caitlin Ison, Flickr, https://www.flickr.com/photos/caitcaitison/28446497399/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/28878622678.jpg"
+SPDX-FileCopyrightText = ["Photo by Special Olympics nationale Sommerspiele 2018, Flickr, https://www.flickr.com/photos/151872093@N05/28878622678/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC0-1.0"
+
+[[annotations]]
+path = "gradcam/real/29208437650.jpg"
+SPDX-FileCopyrightText = ["Photo by SmartDrones Aarhus, Flickr, https://www.flickr.com/photos/smartdrones/29208437650/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC0-1.0"
+
+[[annotations]]
+path = "gradcam/real/34149762504.jpg"
+SPDX-FileCopyrightText = ["Photo by BILL LIU, Flickr, https://www.flickr.com/photos/123250024@N05/34149762504/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/35895012446.jpg"
+SPDX-FileCopyrightText = ["Photo by Abel Maestro Garcia, Flickr, https://www.flickr.com/photos/98156561@N02/35895012446/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/36123854882.jpg"
+SPDX-FileCopyrightText = ["Photo by Cezary Kucharski, Flickr, https://www.flickr.com/photos/35354298@N00/36123854882/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/36551914242.jpg"
+SPDX-FileCopyrightText = ["Photo by Sebrae-SP, Flickr, https://www.flickr.com/photos/sebraesp/36551914242/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/43558496385.jpg"
+SPDX-FileCopyrightText = ["Photo by Stare Siołkowice, Flickr, https://www.flickr.com/photos/staresiolkowice/43558496385/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/43750429694.jpg"
+SPDX-FileCopyrightText = ["Photo by Stare Siołkowice, Flickr, https://www.flickr.com/photos/staresiolkowice/43750429694/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/51263673211.jpg"
+SPDX-FileCopyrightText = ["Photo by Santa Mònica, Flickr, https://www.flickr.com/photos/artssantamonica/51263673211/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/51521655007.jpg"
+SPDX-FileCopyrightText = ["Photo by Santa Mònica, Flickr, https://www.flickr.com/photos/artssantamonica/51521655007/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/51523170084.jpg"
+SPDX-FileCopyrightText = ["Photo by Santa Mònica, Flickr, https://www.flickr.com/photos/artssantamonica/51523170084/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/51523370310.jpg"
+SPDX-FileCopyrightText = ["Photo by Santa Mònica, Flickr, https://www.flickr.com/photos/artssantamonica/51523370310/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/51561139840.jpg"
+SPDX-FileCopyrightText = ["Photo by Kuzinkov Konstantin, Flickr, https://www.flickr.com/photos/193775220@N08/51561139840/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/51859998648.jpg"
+SPDX-FileCopyrightText = ["Photo by Santa Mònica, Flickr, https://www.flickr.com/photos/artssantamonica/51859998648/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/53080776687.jpg"
+SPDX-FileCopyrightText = ["Photo by Sudesb, Flickr, https://www.flickr.com/photos/sudesb/53080776687/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"
+
+[[annotations]]
+path = "gradcam/real/53081287271.jpg"
+SPDX-FileCopyrightText = ["Photo by Sudesb, Flickr, https://www.flickr.com/photos/sudesb/53081287271/", "2025 Mirko Casu, Luca Guarnera, Ignazio Zangara, Pasquale Caponnetto, Sebastiano Battiato"]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-PDM-1.0"

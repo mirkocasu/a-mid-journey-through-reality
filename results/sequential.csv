@@ -1,0 +1,8 @@
+model,variant,term,coef,p
+per-variant regression,alpha,trial,0.0008,0.9563
+per-variant regression,beta,trial,0.0131,0.2712
+per-variant regression,gamma,trial,-0.0172,0.0477
+per-variant regression,delta,trial,-0.0027,0.73
+per-variant regression,epsilon,trial,0.0029,0.8363
+mixed model,all,trial_centered,0.0036,0.1002
+mixed model,all,trial_centered:variant_number,-0.0016,0.0377

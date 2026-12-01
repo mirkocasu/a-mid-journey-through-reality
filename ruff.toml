@@ -1,0 +1,9 @@
+# SPDX-FileCopyrightText: 2026 Mirko Casu
+#
+# SPDX-License-Identifier: MIT
+
+line-length = 120
+target-version = "py312"
+
+[lint]
+select = ["E", "F", "I", "UP", "B"]

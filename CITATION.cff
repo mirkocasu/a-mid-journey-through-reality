@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use these data or images, please cite the paper."
+type: dataset
+title: "A (Mid)journey Through Reality: data, stimuli and Grad-CAM maps"
+abstract: >-
+  Answers of 746 university students who judged whether 15 images were real
+  photographs or made with Midjourney v6, before and after a classifier's
+  suggestion; the 75 images; and the Grad-CAM maps of the ResNet-101
+  classifier.
+authors:
+  - family-names: Casu
+    given-names: Mirko
+    orcid: "https://orcid.org/0000-0001-6975-2241"
+  - family-names: Guarnera
+    given-names: Luca
+    orcid: "https://orcid.org/0000-0001-8315-351X"
+  - family-names: Zangara
+    given-names: Ignazio
+    orcid: "https://orcid.org/0009-0006-4984-9031"
+  - family-names: Caponnetto
+    given-names: Pasquale
+    orcid: "https://orcid.org/0000-0001-7414-155X"
+  - family-names: Battiato
+    given-names: Sebastiano
+    orcid: "https://orcid.org/0000-0001-6127-2470"
+repository-code: "https://github.com/mirkocasu/a-mid-journey-through-reality"
+license: CC-BY-4.0
+keywords:
+  - automation bias
+  - impostor bias
+  - AI-generated images
+  - deepfake detection
+  - Grad-CAM
+preferred-citation:
+  type: article
+  title: "A (Mid)journey Through Reality: Assessing Accuracy, Impostor Bias, and Automation Bias in Human Detection of AI-Generated Images"
+  authors:
+    - family-names: Casu
+      given-names: Mirko
+      orcid: "https://orcid.org/0000-0001-6975-2241"
+    - family-names: Guarnera
+      given-names: Luca
+      orcid: "https://orcid.org/0000-0001-8315-351X"
+    - family-names: Zangara
+      given-names: Ignazio
+      orcid: "https://orcid.org/0009-0006-4984-9031"
+    - family-names: Caponnetto
+      given-names: Pasquale
+      orcid: "https://orcid.org/0000-0001-7414-155X"
+    - family-names: Battiato
+      given-names: Sebastiano
+      orcid: "https://orcid.org/0000-0001-6127-2470"
+  journal: "Human Behavior and Emerging Technologies"
+  volume: 2025
+  issue: 1
+  start: 9977058
+  year: 2025
+  month: 9
+  doi: 10.1155/hbe2/9977058
+  url: "https://doi.org/10.1155/hbe2/9977058"

@@ -1,0 +1,4 @@
+pool,images,correct,accuracy,p_binomial
+real,40,10,25,0.00222143
+midjourney_v6,71,52,73.2394,0.000112269
+midjourney_v6_magnific,71,50,70.4225,0.000766765
